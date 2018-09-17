@@ -3,4 +3,4 @@
 # ・obniz id
 ## 7562-7502
 # ・配線
-## obniz.wired("LM35DZ",  { gnd:0 , output:1, vcc:2})
+## obniz.wired("LM35DZ",  { gnd:9 , output:10, vcc:11})
