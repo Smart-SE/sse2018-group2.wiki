@@ -5,12 +5,17 @@
 ``obniz.wired("LM35DZ",  { gnd:9 , output:10, vcc:11})``
 
 ※サンプルに、0と1をLED設定しているものがあり実行されると高温になるため、ずらしています。
+## ・パーツライブラリお試し
+
+https://obniz.io/sdk/parts/LM35DZ/README.md?iframe=false
 ## ・通信
 インター経由
 （同一ネットワーク上であれば、ローカル）
 
 ## ・クラウドエディタ
 http://obniz.io/program?obniz_id=7562-7502
+## ・所有者公開リポジトリ
+https://obniz.io/users/674
 ## ・ブロックエディタ
 https://obniz.io/makecode/#editor
 ## ・ラズパイ等クラウド外からの使用方法
