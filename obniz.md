@@ -7,6 +7,8 @@
 サンプルに、0と1をLED設定しているものがあり実行されると高温になるため、ずらしています。
 # ・クラウドエディタ
 ## http://obniz.io/program?obniz_id=7562-7502
+# ・ブロックエディタ
+## https://obniz.io/makecode/#editor
 # ・ラズパイ等クラウド外での使用方法
 ## https://kokensha.xyz/obniz/javascript-iot-board-obniz-use-node-js/
 
