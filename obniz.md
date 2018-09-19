@@ -1,5 +1,10 @@
 ## ・稼働状況
-稼働中（水曜日に持参します。）
+~~稼働中~~
+
+WASEDA NEO 出張中
+
+## ・obniz id
+7562-7502
 
 ## ・配線
 ``obniz.wired("LM35DZ",  { gnd:9 , output:10, vcc:11})``
